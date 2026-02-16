@@ -1,76 +1,65 @@
-# Hola, soy Ángel Pérez 👋
+# 🔥 ¡Hola! Soy Angel Perez | DevEngineer72
 
 <div align="center">
-
-### Estudiante de Ciencia de la Computación | UTEC
-### Backend & Frontend Developer en formación
+  
+### 💻 Estudiante de Ciencia de la Computación en UTEC 🎓
+### 🌟 *"¡Enciende tu corazón!"* - Kyojuro Rengoku 🔥
 
 [![Lima, Perú](https://img.shields.io/badge/📍_Lima-Perú-red?style=for-the-badge)](https://github.com/DevEngineer72)
-[![Email](https://img.shields.io/badge/📧_Email-app.dev.tech.pe@gmail.com-0078D4?style=for-the-badge&logo=gmail)](mailto:app.dev.tech.pe@gmail.com)
-[![Disponible para prácticas](https://img.shields.io/badge/💼_Prácticas-Disponible-28a745?style=for-the-badge)](#)
+[![Email](https://img.shields.io/badge/📧_Email-app.dev.tech.pe@gmail.com-blue?style=for-the-badge)](mailto:app.dev.tech.pe@gmail.com)
+[![Disponible para prácticas](https://img.shields.io/badge/💼_Prácticas-Disponible-success?style=for-the-badge)](#)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mí
+## 🚀 Sobre Mí
 
-Soy estudiante de segundo año de **Ciencia de la Computación** en la Universidad de Ingeniería y Tecnología (UTEC). Me apasiona resolver problemas mediante la programación y estoy en constante aprendizaje de nuevas tecnologías. Mi enfoque principal está en el desarrollo **Backend** y **Frontend**, con especial interés en algoritmos y estructuras de datos.
+¡Hola! Soy **Ángel**, estudiante de segundo año de **Ciencia de la Computación** en UTEC. Me apasionan los **algoritmos** y aprender **nuevas tecnologías** cada día. Como Rengoku, creo en el **esfuerzo constante** y en **encender el corazón** en cada línea de código que escribo.
 
 ```python
-class Developer:
+class DevEngineer72:
     def __init__(self):
         self.nombre = "Ángel Pérez"
-        self.ubicacion = "Lima, Perú"
+        self.ubicacion = "Lima, Perú 🇵🇪"
         self.universidad = "UTEC - Ciencia de la Computación"
-        self.año_actual = "Segundo año"
-        self.estado = "Estudiante | Disponible para prácticas"
+        self.año = "Segundo año"
+        self.motto = "¡Enciende tu corazón! 🔥"
         
-    def areas_interes(self):
+    def intereses(self):
         return [
-            "Desarrollo Backend",
-            "Desarrollo Frontend",
-            "Algoritmos y Estructuras de Datos",
-            "Arquitectura de Software"
+            "💻 Desarrollo Backend",
+            "🎨 Desarrollo Frontend", 
+            "🧠 Algoritmos y Estructuras de Datos",
+            "📚 Aprender constantemente"
         ]
     
-    def tecnologias_actuales(self):
-        return {
-            "lenguajes": ["Python", "C++", "HTML", "CSS"],
-            "aprendiendo": ["Python Intermedio", "POO en C++"],
-            "proximo": ["Django", "React", "Bases de Datos"]
-        }
+    def estado_actual(self):
+        return "Enfocado en aprendizaje 📖 | Disponible para prácticas 💼"
 ```
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
+## 🛠️ Tecnologías & Herramientas
 
-### Lenguajes de Programación:
+### 🔹 Lenguajes que manejo:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Herramientas y Tecnologías:
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🔹 Nivel actual:
+- 🐍 **Python:** Básico → Intermedio (en progreso)
+- ⚡ **C++:** Aprendiendo activamente
+- 🎨 **HTML/CSS:** Básico
+- 🌐 **Inglés Técnico:** Básico (mejorando cada día)
 
-### Nivel de Dominio:
-- **Python:** Básico - Intermedio (en progreso)
-- **C++:** Fundamentos y POO (aprendiendo activamente)
-- **HTML/CSS:** Básico
-- **Git/GitHub:** Básico
-- **Inglés Técnico:** Básico (en mejora continua)
-
-### Próximos Objetivos de Aprendizaje:
-- Python Intermedio-Avanzado
-- Programación Orientada a Objetos en C++
-- Frameworks: Django o Flask
-- Bases de Datos (SQL)
-- Desarrollo Frontend con JavaScript
+### 🔹 Próximos objetivos de aprendizaje:
+```
+[████████░░] Python Intermedio
+[██████░░░░] C++ POO
+[███░░░░░░░] Inglés Técnico
+```
 
 ---
 
@@ -80,22 +69,20 @@ class Developer:
 <tr>
 <td width="50%">
 
-### Backend Development
-- Diseño y desarrollo de APIs REST
-- Gestión de bases de datos
-- Arquitectura de software escalable
-- Optimización de algoritmos
-- Desarrollo de sistemas robustos
+### 🔧 Backend Development
+- APIs REST
+- Bases de datos
+- Arquitectura de software
+- Algoritmos eficientes
 
 </td>
 <td width="50%">
 
-### Frontend Development
-- Diseño de interfaces responsivas
-- Experiencia de usuario (UX/UI)
+### 🎨 Frontend Development
+- Diseño responsive
+- Interfaces intuitivas
 - HTML/CSS moderno
-- Desarrollo web interactivo
-- Accesibilidad y rendimiento
+- Experiencia de usuario
 
 </td>
 </tr>
@@ -103,25 +90,21 @@ class Developer:
 
 ---
 
-## 💼 Proyectos Destacados
+## 🚀 Proyectos Destacados
 
-### [Ideas Digitales](https://superb-manatee-89ebf0.netlify.app)
-**Sitio Web Responsive | HTML5 & CSS3**
+### 🌟 [Ideas Digitales](https://superb-manatee-89ebf0.netlify.app) 
+**Página web HTML & CSS | Creado 100% sin IA**
 
-Página web desarrollada completamente desde cero sin uso de frameworks o plantillas. Proyecto enfocado en demostrar habilidades fundamentales de desarrollo web.
+```
+📌 Tecnologías: HTML5, CSS3
+🎯 Objetivo: Diseño web responsivo y moderno
+✨ Destacado: Proyecto completamente autodidacta
+🔗 Demo: https://superb-manatee-89ebf0.netlify.app
+```
 
-**Características:**
-- Diseño responsivo y moderno
-- Código limpio y semántico
-- Optimización para múltiples dispositivos
-- Desarrollado 100% de forma independiente
+> 💡 Este proyecto representa mi primer paso en el desarrollo web, construido con esfuerzo y dedicación.
 
-**Tecnologías:** HTML5, CSS3  
-**Demo en vivo:** [Ver proyecto](https://superb-manatee-89ebf0.netlify.app)
-
----
-
-_Actualmente trabajando en nuevos proyectos que serán añadidos próximamente..._
+_🔜 Más proyectos en camino..._
 
 ---
 
@@ -129,11 +112,11 @@ _Actualmente trabajando en nuevos proyectos que serán añadidos próximamente..
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DevEngineer72&theme=dark&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=DevEngineer72&show_icons=true&theme=tokyonight&hide_border=true&locale=es)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DevEngineer72&layout=compact&theme=vision-friendly-dark&hide_border=true&locale=es)](https://github.com/anuraghazra/github-readme-stats)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=DevEngineer72&layout=compact&theme=tokyonight&hide_border=true&locale=es)
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DevEngineer72&theme=github_dark)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=DevEngineer72&theme=tokyonight&hide_border=true&locale=es)
 
 </div>
 
@@ -155,38 +138,34 @@ _Actualmente trabajando en nuevos proyectos que serán añadidos próximamente..
 
 ---
 
-## 💼 Disponibilidad para Prácticas Profesionales
+## 💼 Buscando Oportunidades
 
-Actualmente me encuentro **disponible para prácticas preprofesionales** en empresas de Lima, Perú. Busco una oportunidad donde pueda:
+Estoy **disponible para prácticas preprofesionales** en empresas de Lima, Perú. Busco un entorno donde pueda:
 
-- Aplicar y profundizar mis conocimientos en proyectos reales
-- Aprender de profesionales experimentados en el área de desarrollo
-- Contribuir al equipo con código de calidad y buenas prácticas
-- Desarrollar habilidades técnicas y profesionales en un entorno empresarial
+```
+✨ Aplicar mis conocimientos en proyectos reales
+🚀 Aprender de desarrolladores experimentados
+💡 Contribuir con código limpio y eficiente
+🔥 Seguir creciendo como profesional
+```
 
-**Ubicación:** Lima, Perú  
-**Disponibilidad:** Media jornada (compatible con horario académico)  
-**Áreas de preferencia:** Backend Development, Frontend Development, Full Stack  
-**Modalidad:** Presencial o remota
+### 📍 Ubicación: Lima, Perú
+### ⏰ Disponibilidad: Media jornada (compatible con estudios)
+### 🎯 Áreas de interés: Backend, Frontend, Full Stack
 
 ---
 
-## 📚 Aprendizaje Continuo
+## 🌱 En constante aprendizaje
 
-Mi filosofía profesional se basa en la **mejora constante** y el **aprendizaje continuo**. Actualmente enfocado en:
+> *"No importa cuánto talento tengas, si no trabajas duro, no llegarás a ningún lado."* - Kyojuro Rengoku 🔥
 
-- Profundizar conocimientos en Python (nivel intermedio-avanzado)
-- Dominar Programación Orientada a Objetos con C++
-- Mejorar habilidades de comunicación en inglés técnico
-- Practicar y resolver problemas algorítmicos
-- Desarrollar proyectos personales para consolidar conocimientos
-- Estudiar fundamentos de bases de datos y arquitectura de software
+Mi filosofía es **mejorar cada día**, como un verdadero Hashira del código. Actualmente enfocado en:
 
-**Metodología de aprendizaje:**
-- Estudio de documentación oficial y recursos académicos
-- Implementación práctica mediante proyectos
-- Participación en comunidades de desarrollo
-- Análisis de código de proyectos open source
+- 📚 Profundizar en Python (intermedio)
+- ⚡ Dominar C++ y POO
+- 🌐 Mejorar mi inglés técnico
+- 🧠 Resolver problemas algorítmicos
+- 💻 Construir proyectos personales
 
 ---
 
@@ -202,43 +181,59 @@ Mi filosofía profesional se basa en la **mejora constante** y el **aprendizaje 
 
 ---
 
-## 📈 Objetivos Profesionales
+## 🎮 Fun Facts
 
-### Corto Plazo (2026):
-- Dominar Python a nivel intermedio-avanzado
-- Completar fundamentos sólidos de C++ y POO
-- Desarrollar un portafolio de 5 proyectos técnicos bien documentados
-- Obtener mi primera práctica preprofesional en una empresa tech
-- Mejorar inglés técnico para lectura de documentación
+```javascript
+const angelPerez = {
+  anime_favorito: "Kimetsu no Yaiba (Demon Slayer) 🗡️",
+  personaje_inspirador: "Kyojuro Rengoku - El Pilar de las Llamas 🔥",
+  lema: "¡Enciende tu corazón y sigue adelante!",
+  hobbies: ["Programar", "Resolver algoritmos", "Aprender tecnologías nuevas"],
+  meta_2026: "Convertirme en un desarrollador Full Stack competente 🚀"
+};
+```
 
-### Mediano Plazo (2027):
-- Especializarme en Backend o Full Stack Development
-- Contribuir activamente a proyectos open source
-- Aprender y dominar frameworks modernos (Django, Flask, React)
-- Desarrollar habilidades en bases de datos y arquitectura de software
-- Participar en hackathons y competencias de programación
+---
 
-### Largo Plazo (2028+):
-- Graduarme como Bachiller en Ciencia de la Computación
-- Trabajar como desarrollador en empresas innovadoras del sector tecnológico
-- Alcanzar nivel senior en mi área de especialización
-- Compartir conocimiento con la comunidad tech mediante mentorías o charlas
-- Mantenerme actualizado con las últimas tendencias en tecnología
+## 📈 Mis Objetivos
+
+### 🎯 Corto plazo (2026):
+- ✅ Dominar Python a nivel intermedio
+- ✅ Completar fundamentos de C++
+- ✅ Crear 5 proyectos personales
+- ✅ Conseguir mi primera práctica preprofesional
+
+### 🚀 Mediano plazo (2027):
+- 🔥 Especializarme en Backend o Full Stack
+- 🔥 Contribuir a proyectos open source
+- 🔥 Aprender frameworks modernos (Django, React)
+- 🔥 Mejorar inglés técnico a nivel intermedio
+
+### 💫 Largo plazo (2028+):
+- ⭐ Graduarme como Científico de la Computación
+- ⭐ Trabajar en empresas tech innovadoras
+- ⭐ Ser un desarrollador senior
+- ⭐ Compartir conocimiento con la comunidad
 
 ---
 
 <div align="center">
 
-## Abierto a Colaboraciones y Oportunidades
+## 🔥 *"¡Enciende tu corazón y no te rindas nunca!"* 🔥
 
-### ¿Interesado en colaborar en un proyecto o tienes una oportunidad de prácticas?
+### ⚡ Abierto a colaborar en proyectos | Disponible para prácticas ⚡
 
-📧 **Contáctame:** app.dev.tech.pe@gmail.com
+![Anime Coding](https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif)
 
 ---
 
-![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=DevEngineer72.DevEngineer72&left_color=gray&right_color=blue&left_text=Visitas)
+### 💌 ¿Tienes un proyecto interesante o una oportunidad de prácticas?
+### 📧 ¡Escríbeme! app.dev.tech.pe@gmail.com
 
-*Última actualización: Febrero 2026*
+---
+
+![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=DevEngineer72.DevEngineer72&left_color=gray&right_color=red&left_text=Visitas%20al%20perfil)
+
+**Hecho con 🔥 y ☕ por Ángel Pérez**
 
 </div>
