@@ -1,4 +1,4 @@
-# 🔥 ¡Hola! Soy Angel Perez | DevEngineer72
+# 🔥 ¡Hola! Soy DevEngineer72
 
 <div align="center">
   
@@ -15,12 +15,12 @@
 
 ## 🚀 Sobre Mí
 
-¡Hola! Soy **Ángel**, estudiante de segundo año de **Ciencia de la Computación** en UTEC. Me apasionan los **algoritmos** y aprender **nuevas tecnologías** cada día. Como Rengoku, creo en el **esfuerzo constante** y en **encender el corazón** en cada línea de código que escribo.
+¡Hola! Soy **DevEngineer**, estudiante de segundo año de **Ciencia de la Computación** en UTEC. Me apasionan los **algoritmos** y aprender **nuevas tecnologías** cada día. Como Rengoku, creo en el **esfuerzo constante** y en **encender el corazón** en cada línea de código que escribo.
 
 ```python
 class DevEngineer72:
     def __init__(self):
-        self.nombre = "Ángel Pérez"
+        self.nombre = "DevEngineer"
         self.ubicacion = "Lima, Perú 🇵🇪"
         self.universidad = "UTEC - Ciencia de la Computación"
         self.año = "Segundo año"
@@ -184,7 +184,7 @@ Mi filosofía es **mejorar cada día**, como un verdadero Hashira del código. A
 ## 🎮 Fun Facts
 
 ```javascript
-const angelPerez = {
+const DevEngineer = {
   anime_favorito: "Kimetsu no Yaiba (Demon Slayer) 🗡️",
   personaje_inspirador: "Kyojuro Rengoku - El Pilar de las Llamas 🔥",
   lema: "¡Enciende tu corazón y sigue adelante!",
@@ -234,6 +234,6 @@ const angelPerez = {
 
 ![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=DevEngineer72.DevEngineer72&left_color=gray&right_color=red&left_text=Visitas%20al%20perfil)
 
-**Hecho con 🔥 y ☕ por Ángel Pérez**
+**Hecho con 🔥 y ☕ por DevEngineer**
 
 </div>
