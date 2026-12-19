@@ -1,9 +1,8 @@
 <h1 align="center">Hi , I'm Angel Perez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
+<!--
 <img align="right" width=500px alt="Unicorn" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExamE4a3J5ZzNpemRzemUyNW15NGgzZzJta2JoYjk1d2ZlaG0zNWF0bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FeVg8ViEczcxG/giphy.gif"/>
-<!-- 
-<img align="right" width="500px" alt="Developer" src="https://media1.giphy.com/media/3kPDmoWdBpQPNhCnUG/giphy.gif"/>
 -->
+<img align="right" width="500px" alt="Developer" src="https://media1.giphy.com/media/3kPDmoWdBpQPNhCnUG/giphy.gif"/>
 
 ### <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
 
